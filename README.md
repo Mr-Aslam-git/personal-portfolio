@@ -5,8 +5,8 @@ This website showcases my **profile, hobbies, skills, and interests** in a singl
 
 
 ## Links
-- **GitHub Repository:** [your-github-link]
-- **Live Website:** [your-deployment-link]
+- **GitHub Repository:** []
+- **Live Website:** []
 
 ## Features
 - **Header Section:** Displays full name and a short introduction.  
